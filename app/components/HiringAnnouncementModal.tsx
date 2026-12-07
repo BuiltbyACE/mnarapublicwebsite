@@ -4,11 +4,11 @@ import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { X } from 'lucide-react';
 
-const SESSION_KEY = 'mnara-hiring-seen';
+const SESSION_KEY = 'mnara-admissions-2027-seen';
 
 const hiringAnnouncement = {
-  image: '/advert.jpeg',
-  alt: 'Mnara School — Advert',
+  image: '/images/Mnara%20School%20Admissions%202027.png',
+  alt: 'Mnara School Admissions 2027',
 };
 
 const studentIllustration = {
@@ -57,7 +57,7 @@ export default function HiringAnnouncementModal() {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Hiring announcement"
+      aria-label="Admissions announcement"
       className={`fixed inset-0 z-[200] flex items-center justify-center transition-opacity duration-280 ${
         closing ? 'opacity-0' : 'opacity-100'
       }`}
@@ -89,7 +89,7 @@ export default function HiringAnnouncementModal() {
           {/* Close button */}
           <button
             onClick={close}
-            aria-label="Close hiring announcement"
+            aria-label="Close announcement"
             className="absolute -top-3 -right-3 sm:top-0 sm:right-0 z-[3] w-10 h-10 flex items-center justify-center rounded-full bg-white text-text-dark shadow-lg hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-primary"
           >
             <X size={20} />
